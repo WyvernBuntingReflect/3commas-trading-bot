@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_3Commas_Bot-2D7FE5?style=for-the-badge)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download](https://img.shields.io/badge/⬇_Download_3Commas_Bot-2D7FE5?style=for-the-badge)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 </div>
 
@@ -58,9 +58,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 </div>
 
@@ -73,7 +73,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_3Commas_Bot-2D7FE5?style=for-the-badge)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download](https://img.shields.io/badge/⬇_Download_3Commas_Bot-2D7FE5?style=for-the-badge)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 </div>
 
@@ -116,7 +116,7 @@
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 1. Click the badge above → download macOS package
 2. Open **Terminal** (`⌘ + Space` → Terminal → Enter)
@@ -141,7 +141,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_3Commas_Bot-2D7FE5?style=for-the-badge)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download](https://img.shields.io/badge/⬇_Download_3Commas_Bot-2D7FE5?style=for-the-badge)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 </div>
 
